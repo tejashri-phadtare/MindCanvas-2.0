@@ -1,0 +1,55 @@
+﻿# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Node.js
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and test output
+*.log
+.coverage
+.pytest_cache/
+
+# Local databases (backed up separately)
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Additional Python caches & virtual environments
+env/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend build variants & local overrides
+dist-ssr/
+*.local
+
+# Keys, certificates, and cloud service accounts
+*.pem
+*.key
+*serviceAccount*.json
+firebase-adminsdk*.json
+# Vite cache
+.vite/

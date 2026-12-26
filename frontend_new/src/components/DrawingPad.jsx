@@ -1,0 +1,1 @@
+const dataURL = canvas.toDataURL("image/png");

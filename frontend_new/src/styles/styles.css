@@ -1,0 +1,13 @@
+/* ==========================================================================
+   MindCanvas 2.0 — Global Stylesheet Entry Point
+   Import order:
+   1. tokens.css     — Design tokens & CSS variables
+   2. base.css       — Reset, typography, focus states, motion preferences
+   3. layout.css     — App shell, containers, spacing helpers, responsive grids
+   4. components.css — Cards, buttons, form controls, badges, minimal .nav
+   ========================================================================== */
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./layout.css";
+@import "./components.css";
