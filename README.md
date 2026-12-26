@@ -168,7 +168,14 @@ Location: `notebooks/mindcanvas_eda.ipynb`
 
 ## Screenshots
 
-Screenshots for the **Mood Check-In (`/`)**, **Dashboard (`/dashboard`)**, **Activities (`/activity`)**, and **Insights (`/insights`)** views will be added here after final UI captures are recorded.
+### Home – Mood Check-In
+![Mood Check-In](screenshots/home.png)
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Insights
+![Insights](screenshots/insights.png)
 
 ---
 
