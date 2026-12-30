@@ -6,6 +6,7 @@ const NAV_ITEMS = [
   { to: "/dashboard", label: "Dashboard" },
   { to: "/activity", label: "Activities" },
   { to: "/insights", label: "Insights" },
+  { to: "/mini-games", label: "Mini Games" },
 ];
 
 export default function Navbar() {
